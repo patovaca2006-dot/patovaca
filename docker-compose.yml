@@ -1,0 +1,17 @@
+services:
+  solidity-pvaca:
+    container_name: SOLIDITY-PVACA
+    image: solidity-pvaca:1.0.0
+    build:
+      context: .
+      dockerfile: Dockerfile
+    working_dir: /app
+    volumes:
+      - .:/app
+      - solidity-pvaca-node-modules:/app/node_modules
+    stdin_open: true
+    tty: true
+    command: bash
+
+volumes:
+  solidity-pvaca-node-modules:
