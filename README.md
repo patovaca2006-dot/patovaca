@@ -18,8 +18,15 @@ La solución utiliza Docker para encapsular las herramientas y dependencias, Sol
 
 El propósito es demostrar cómo la tecnología Blockchain puede contribuir a la integridad, trazabilidad y consulta de información durante las diferentes etapas de una cadena productiva.
 
-## Arquitectura multiplataforma
-![Arquitectura Docker Multiplataforma](./Arquitectura%20Docker%20Multiplataforma%20para%20Blockchain.png)
+## Arquitectura multiplataforma Docker
+
+El proyecto POWERTRON-SOLIDITY utiliza una imagen Docker multiplataforma compatible con AWS EC2 (AMD64) y Raspberry Pi 5 (ARM64). Docker selecciona automáticamente la arquitectura correspondiente al dispositivo.
+
+![UTPL - Arquitectura Docker Multiplataforma](./Arquitectura%20Docker%20Multiplataforma%20para%20Blockchain.png)
+
+**Imagen Docker:** `dockerpatricio2027/powertron-solidity:1.1.0`
+
+---
 
 ## 2. Objetivos
 
