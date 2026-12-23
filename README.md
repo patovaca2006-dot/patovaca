@@ -18,6 +18,9 @@ La solución utiliza Docker para encapsular las herramientas y dependencias, Sol
 
 El propósito es demostrar cómo la tecnología Blockchain puede contribuir a la integridad, trazabilidad y consulta de información durante las diferentes etapas de una cadena productiva.
 
+## Arquitectura multiplataforma
+![Arquitectura Docker Multiplataforma](./Arquitectura%20Docker%20Multiplataforma%20para%20Blockchain.png)
+
 ## 2. Objetivos
 
 ### Objetivo general
